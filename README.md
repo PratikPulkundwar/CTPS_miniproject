@@ -24,4 +24,4 @@ There is No practical use of Python in making of the organiser.
 
 Therefore, it acts as a simple explainer of how the working of these sorting algorithms work.
 
-The HTTP of our project: [text](https://github.com/PratikPulkundwar/CTPS_miniproject.git)
+The HTTP of our project: https://github.com/PratikPulkundwar/CTPS_miniproject.git
